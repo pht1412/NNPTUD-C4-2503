@@ -25,7 +25,10 @@ coverage
 # nyc test coverage
 .nyc_output
 
+<<<<<<< HEAD
 # Grunt intermediate storage (http://gruntjs.com/creating-plugins#storing-task-files)
+=======
+>>>>>>> 7d28b9f05024dab85fdfc57e47a1903a3c5d01c5
 # Grunt intermediate storage (https://gruntjs.com/creating-plugins#storing-task-files)
 .grunt
 
@@ -42,8 +45,11 @@ build/Release
 node_modules/
 jspm_packages/
 
+<<<<<<< HEAD
 # Typescript v1 declaration files
 typings/
+=======
+>>>>>>> 7d28b9f05024dab85fdfc57e47a1903a3c5d01c5
 # Snowpack dependency directory (https://snowpack.dev/)
 web_modules/
 
@@ -68,11 +74,14 @@ web_modules/
 # Yarn Integrity file
 .yarn-integrity
 
+<<<<<<< HEAD
 # dotenv environment variables file
 .env
 
 # next.js build output
 .next
+=======
+>>>>>>> 7d28b9f05024dab85fdfc57e47a1903a3c5d01c5
 # dotenv environment variable files
 .env
 .env.*
